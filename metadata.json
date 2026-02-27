@@ -1,0 +1,7 @@
+{
+  "name": "住宅工事 監督用チェックリスト (SiteManager Pro)",
+  "description": "現場監督向けの住宅工事品質・発注・工程管理アプリ。写真・数値必須化と工程ロック機能で重大事故と手配漏れを防止します。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
